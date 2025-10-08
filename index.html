@@ -3,56 +3,34 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Notaciones</title>
-    <link rel="stylesheet" href="public/css/bootstrap.css">
-    <link rel="stylesheet" href="public/css/main.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verificador de Palíndromos</title>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 </head>
 
-<body>
+<body class="bg-light d-flex align-items-center justify-content-center vh-100">
 
-    <div class="container mt-5">
-        <h1 class="text-center mb-4">Conversor de Notaciones</h1>
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-8 col-lg-6">
+                <div class="card p-5 text-center">
+                    <h1 class="fw-bold text-primary mb-4">Verificador de Palíndromos</h1>
+                    <p class="text-secondary mb-4">Escribe una palabra o frase y descubre si se lee igual al revés</p>
 
-        <!-- Entrada -->
-        <div class="card p-4 shadow">
-            <div class="mb-3">
-                <label for="expresion" class="form-label">Escribe una expresión infija:</label>
-                <div class="input-group">
-                    <input type="text" id="expresion" class="form-control" placeholder="Ej: (2 + 4) / (10 * 1)">
-                    <button id="convertir" class="btn btn-danger" style="width: 100px;">Calcular</button>
+                    <div class="input-group mb-4">
+                        <input type="text" class="form-control form-control-lg text-center"
+                            placeholder="Ejemplo: Anita lava la tina" id="datos">
+                    </div>
+
+                    <button type="button" class="btn btn-danger btn-lg w-50 text-white btn-check-palindromo" id="generar">
+                        Verificar
+                    </button>
                 </div>
             </div>
         </div>
-
-        <!-- Card Infija -->
-        <div class="card mt-4 p-4 shadow border-primary">
-            <h4 class="text-primary">Notación Infija</h4>
-            <p class="mb-1"><b>Expresión:</b> <span id="infija">-</span></p>
-            <p class="mb-1"><b>Resultado:</b> <span id="res_infija">-</span></p>
-            <p class="mb-0 text-muted small">Tiempo: <span id="tiempo_ni">-</span></p>
-        </div>
-
-        <!-- Card Prefija -->
-        <div class="card mt-4 p-4 shadow border-success">
-            <h4 class="text-success">Notación Prefija</h4>
-            <p class="mb-1"><b>Expresión:</b> <span id="prefija">-</span></p>
-            <p class="mb-1"><b>Resultado:</b> <span id="res_prefija">-</span></p>
-            <p class="mb-0 text-muted small">Tiempo: <span id="tiempo_np">-</span></p>
-        </div>
-
-        <!-- Card Postfija -->
-        <div class="card mt-4 p-4 shadow border-warning">
-            <h4 class="text-warning">Notación Postfija</h4>
-            <p class="mb-1"><b>Expresión:</b> <span id="postfija">-</span></p>
-            <p class="mb-1"><b>Resultado:</b> <span id="res_postfija">-</span></p>
-            <p class="mb-0 text-muted small">Tiempo: <span id="tiempo_npo">-</span></p>
-        </div>
-
     </div>
 
-    <script src="src/main.js"></script>
-    <script src="src/bootstrap.js"></script>
+    <script src="./bundle.js"></script>
 </body>
 
 </html>
