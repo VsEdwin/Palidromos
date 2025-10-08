@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Notaciones</title>
+    <link rel="stylesheet" href="public/css/bootstrap.css">
+    <link rel="stylesheet" href="public/css/main.css">
+</head>
+
+<body>
+
+    <div class="container mt-5">
+        <h1 class="text-center mb-4">Conversor de Notaciones</h1>
+
+        <!-- Entrada -->
+        <div class="card p-4 shadow">
+            <div class="mb-3">
+                <label for="expresion" class="form-label">Escribe una expresión infija:</label>
+                <div class="input-group">
+                    <input type="text" id="expresion" class="form-control" placeholder="Ej: (2 + 4) / (10 * 1)">
+                    <button id="convertir" class="btn btn-danger" style="width: 100px;">Calcular</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card Infija -->
+        <div class="card mt-4 p-4 shadow border-primary">
+            <h4 class="text-primary">Notación Infija</h4>
+            <p class="mb-1"><b>Expresión:</b> <span id="infija">-</span></p>
+            <p class="mb-1"><b>Resultado:</b> <span id="res_infija">-</span></p>
+            <p class="mb-0 text-muted small">Tiempo: <span id="tiempo_ni">-</span></p>
+        </div>
+
+        <!-- Card Prefija -->
+        <div class="card mt-4 p-4 shadow border-success">
+            <h4 class="text-success">Notación Prefija</h4>
+            <p class="mb-1"><b>Expresión:</b> <span id="prefija">-</span></p>
+            <p class="mb-1"><b>Resultado:</b> <span id="res_prefija">-</span></p>
+            <p class="mb-0 text-muted small">Tiempo: <span id="tiempo_np">-</span></p>
+        </div>
+
+        <!-- Card Postfija -->
+        <div class="card mt-4 p-4 shadow border-warning">
+            <h4 class="text-warning">Notación Postfija</h4>
+            <p class="mb-1"><b>Expresión:</b> <span id="postfija">-</span></p>
+            <p class="mb-1"><b>Resultado:</b> <span id="res_postfija">-</span></p>
+            <p class="mb-0 text-muted small">Tiempo: <span id="tiempo_npo">-</span></p>
+        </div>
+
+    </div>
+
+    <script src="src/main.js"></script>
+    <script src="src/bootstrap.js"></script>
+</body>
+
+</html>
